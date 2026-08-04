@@ -127,23 +127,6 @@ assets/              Icon masters (transparent + chromakey)
 examples/presets/    Sample ntsc-rs preset JSON files
 ```
 
-## Publishing to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial release: AnalogForge 0.1.0"
-gh repo create analog-forge --public --source=. --remote=origin --push
-```
-
-Or create an empty repo on GitHub, then:
-
-```bash
-git remote add origin https://github.com/<you>/analog-forge.git
-git branch -M main
-git push -u origin main
-```
-
 ## Credits
 
 - VHS / NTSC processing: [ntsc-rs](https://github.com/ntsc-rs/ntsc-rs) (MIT / Apache-2.0)
